@@ -6,7 +6,7 @@ readme = "README.md"
 requires-python = ">=3.12"
 dependencies = [
     "dotenv>=0.9.9",
-    "websockets>=15.0.1",
+    "websockets>=17.4",
 ]
 
 [tool.setuptools.packages.find]
