@@ -1,5 +1,5 @@
 # Usa l'immagine slim per la base Debian
-FROM python:3.12-slim
+FROM python:3.15-slim
 RUN pip install uv
 
 RUN apt-get update && apt-get install -y --no-install-recommends \
